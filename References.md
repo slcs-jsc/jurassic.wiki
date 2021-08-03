@@ -16,3 +16,12 @@ This is a list of selected papers in which JURASSIC was applied:
 
 * P. Baumeister, T. Hater, S. griessbach, L. Hoffmann, D. Pleiter, B. Rombach, and M. Bühler. Strategies for forward modelling of infrared radiative transfer on GPUs. Parallel Computing is Everywhere, 32:369, 2018.
 
+* S. Griessbach, L. Hoffmann, R. Spang, M. v. Hobe, R. Müller, and M. Riese. Infrared limb emission measurements of aerosol in the troposphere and stratosphere. Atmospheric measurement techniques, 9(9):4399–4423, 2016.
+
+* A. Orr, J. Hosking, L. Hoffmann, J. Keeble, S. Dean, H. Roscoe, N. Abraham, S. Vosper, and P. Braesicke. Inclusion of mountain-wave-induced cooling for the formation of PSCs over the antarctic peninsula in a chemistry–climate model. Atmospheric chemistry and physics, 15(2):1071–1086, 2015.
+
+* C. I. Meyer and L. Hoffmann. Validation of airs high-resolution stratospheric temperature retrievals. In Remote Sensing of Clouds and the Atmosphere XIX; and Optics in Atmospheric Propagation and Adaptive Systems XVII, volume 9242, page 92420L. International Society for Optics and Photonics, 2014.
+
+* L. Hoffmann, S. Griessbach, and C. I. Meyer. Volcanic emissions from AIRS observations: detection methods, case study, and statistical analysis. In Remote Sensing of Clouds and the Atmosphere XIX; and Optics in Atmospheric Propagation and Adaptive Systems XVII, volume 9242, page 924214. International Society for Optics and Photonics, 2014.
+
+* S. Griessbach, L. Hoffmann, R. Spang, and M. Riese. Volcanic ash detection with infrared limb sounding: Mipas observations and radiative transfer simulations. Atmospheric measurement techniques, 7(5):1487–1507, 2014.
