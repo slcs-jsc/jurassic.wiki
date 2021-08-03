@@ -7,3 +7,5 @@
 * [README file](https://github.com/slcs-jsc/jurassic/blob/master/README.md)
 
 * [Doxygen manual](https://slcs-jsc.github.io/jurassic)
+
+* [References](References)
