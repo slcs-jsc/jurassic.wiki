@@ -9,3 +9,9 @@
 * [Doxygen manual](https://slcs-jsc.github.io/jurassic)
 
 * [References](References)
+
+## Links
+
+* [Data repository](https://datapub.fz-juelich.de/slcs/jurassic)
+
+* [Nightly builds](https://datapub.fz-juelich.de/slcs/jurassic/nightly_builds)
