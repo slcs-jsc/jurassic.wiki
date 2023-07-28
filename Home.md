@@ -20,8 +20,8 @@
 
 * [Helmholtz Research Software Directory](https://helmholtz.software/software/jurassic)
 
-* [JURASSIC chat channel](https://chat.fz-juelich.de/channel/jurassic) (internal)
+* [Rocket.Chat channel](https://chat.fz-juelich.de/channel/jurassic) (internal)
 
-* [JURASSIC data repository](https://datapub.fz-juelich.de/slcs/jurassic)
+* [Data repository](https://datapub.fz-juelich.de/slcs/jurassic)
 
 * [Nightly builds](https://datapub.fz-juelich.de/slcs/jurassic/nightly_builds)
