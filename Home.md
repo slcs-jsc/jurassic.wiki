@@ -18,6 +18,8 @@
 
 ## Links
 
+* [Helmholtz Research Software Directory](https://helmholtz.software/software/jurassic)
+
 * [JURASSIC chat channel](https://chat.fz-juelich.de/channel/jurassic) (internal)
 
 * [JURASSIC data repository](https://datapub.fz-juelich.de/slcs/jurassic)
