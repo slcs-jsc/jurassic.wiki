@@ -12,7 +12,7 @@
 
 * [Reference paper](https://doi.org/10.5194/gmd-15-1855-2022)
 
-* [Other references](References)
+* [Other references](https://slcs-jsc.github.io/jurassic/references)
 
 * [License](https://github.com/slcs-jsc/jurassic/blob/master/COPYING)
 
