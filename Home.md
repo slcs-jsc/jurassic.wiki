@@ -1,6 +1,6 @@
 # Welcome to the JURASSIC wiki!
 
-* This wiki provides information for new users and developers of the JURASSIC radiative transfer model.
+* This wiki provides information for users and developers of the JURASSIC radiative transfer model.
 
 ## Documentation
 
