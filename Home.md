@@ -25,3 +25,5 @@
 * [Data repository](https://datapub.fz-juelich.de/slcs/jurassic)
 
 * [Nightly builds](https://datapub.fz-juelich.de/slcs/jurassic/nightly_builds)
+
+* [ESM Buildbot](https://esm-buildbot.fz-juelich.de) (internal)
