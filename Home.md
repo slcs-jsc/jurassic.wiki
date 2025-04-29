@@ -10,7 +10,7 @@
 
 * [Doxygen manual](https://slcs-jsc.github.io/jurassic/doxygen)
 
-* [AI-based documentation](https://www.deepwiki.com/slcs-jsc/jurassic)
+* [AI documentation](https://www.deepwiki.com/slcs-jsc/jurassic)
 
 * [Reference paper](https://doi.org/10.5194/gmd-15-1855-2022)
 
