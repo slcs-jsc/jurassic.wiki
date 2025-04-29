@@ -16,7 +16,15 @@
 
 * [Other references](https://slcs-jsc.github.io/jurassic/references)
 
-* [License](https://github.com/slcs-jsc/jurassic/blob/master/COPYING)
+* [Citation file](https://github.com/slcs-jsc/jurassic/blob/master/CITATION.cff)
+
+* [Code of conduct](https://github.com/slcs-jsc/jurassic/blob/master/CODE_OF_CONDUCT.md)
+
+* [Contributing guidelines](https://github.com/slcs-jsc/jurassic/blob/master/CONTRIBUTING.md)
+
+* [Software dependencies](https://github.com/slcs-jsc/jurassic/blob/master/DEPENDENCIES.md)
+
+* [License](https://github.com/slcs-jsc/mptrac/blob/jurassic/COPYING)
 
 ## Links
 
