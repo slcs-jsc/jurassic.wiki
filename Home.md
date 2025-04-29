@@ -24,7 +24,7 @@
 
 * [Software dependencies](https://github.com/slcs-jsc/jurassic/blob/master/DEPENDENCIES.md)
 
-* [License](https://github.com/slcs-jsc/mptrac/blob/jurassic/COPYING)
+* [License](https://github.com/slcs-jsc/jurassic/blob/master/COPYING)
 
 ## Links
 
