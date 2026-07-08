@@ -30,7 +30,7 @@
 
 * [Helmholtz Research Software Directory](https://helmholtz.software/software/jurassic)
 
-* [Rocket.Chat channel](https://chat.fz-juelich.de/channel/jurassic) (internal)
+* [JURASSIC Matrix room](https://matrix.to/#/#jurassic:fz-juelich.de)
 
 * [Data repository](https://datapub.fz-juelich.de/slcs/jurassic)
 
