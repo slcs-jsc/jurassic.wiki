@@ -30,7 +30,7 @@
 
 * [Helmholtz Research Software Directory](https://helmholtz.software/software/jurassic)
 
-* [JURASSIC Matrix room](https://matrix.to/#/#jurassic:fz-juelich.de)
+* [Matrix room](https://matrix.to/#/#jurassic:fz-juelich.de)
 
 * [Data repository](https://datapub.fz-juelich.de/slcs/jurassic)
 
