@@ -43,7 +43,6 @@ community resources.
 - [JURASSIC data repository](https://datapub.fz-juelich.de/slcs/jurassic) — Precomputed spectroscopic lookup tables and model-related data resources.
 - [Nightly builds](https://datapub.fz-juelich.de/slcs/jurassic/nightly_builds) — Automated regression testing across computing platforms.
 - [GitHub Actions](https://github.com/slcs-jsc/jurassic/actions) — Continuous integration and automated workflows.
-- [ESM Buildbot](https://esm-buildbot.fz-juelich.de) — Automated build and testing infrastructure (internal access).
 
 ## Community and development
 
